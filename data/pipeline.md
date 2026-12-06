@@ -2960,151 +2960,298 @@
 
 - [x] ~~https://weworkremotely.com/remote-jobs/anthropic-community-engagement-manager-data-centers-montana-utah | Anthropic | Community Engagement Manager, Data Centers (Montana & Utah) | Anywhere in the World | posted: 2026-11-22~~ — removed from fresh matches
 
-- [ ] https://weworkremotely.com/remote-jobs/tailscale-community-engagement-and-advocacy-manager-1 | Tailscale | Community Engagement and Advocacy Manager | Anywhere in the World | posted: 2026-11-23
+- [x] ~~https://weworkremotely.com/remote-jobs/tailscale-community-engagement-and-advocacy-manager-1 | Tailscale | Community Engagement and Advocacy Manager | Anywhere in the World | posted: 2026-11-23~~ — swept: stale (8d old, first seen 2026-11-23)
 
-- [ ] https://www.linkedin.com/jobs/view/4492613403/ | ASBIS | Community Manager (LORGAR) | Poland (Remote) | note: query: tu búsqueda abierta / ats api: active
-- [ ] https://www.linkedin.com/jobs/view/4493777648/ | AUGE® International Consulting | Social Media Manager | Italy (Remote) | note: query: social/content · EU remote / ats api: active
+- [x] ~~https://www.linkedin.com/jobs/view/4492613403/ | ASBIS | Community Manager (LORGAR) | Poland (Remote) | note: query: tu búsqueda abierta / ats api: active~~ — swept: stale (8d old, first seen 2026-11-23)
+- [x] ~~https://www.linkedin.com/jobs/view/4493777648/ | AUGE® International Consulting | Social Media Manager | Italy (Remote) | note: query: social/content · EU remote / ats api: active~~ — swept: stale (8d old, first seen 2026-11-23)
 
-- [ ] https://jobs.ashbyhq.com/Ashby/7eebfe58-26ce-4d83-8e87-5e2b1e61a0d9 | ashby | Community Lead & Talent Acquisition Advisor - EMEA | United Kingdom · London · Remote | 80000-135000 GBP | posted: 2026-11-23
-- [ ] https://jobs.ashbyhq.com/Ashby/1f7e3bd7-a3a6-4ead-ab68-f126084868e3 | ashby | Community Lead & Talent Acquisition Advisor - DACH | Remote - European Union | 100000-130000 EUR | posted: 2026-11-23
+- [x] ~~https://jobs.ashbyhq.com/Ashby/7eebfe58-26ce-4d83-8e87-5e2b1e61a0d9 | ashby | Community Lead & Talent Acquisition Advisor - EMEA | United Kingdom · London · Remote | 80000-135000 GBP | posted: 2026-11-23~~ — swept: stale (8d old, first seen 2026-11-24)
+- [x] ~~https://jobs.ashbyhq.com/Ashby/1f7e3bd7-a3a6-4ead-ab68-f126084868e3 | ashby | Community Lead & Talent Acquisition Advisor - DACH | Remote - European Union | 100000-130000 EUR | posted: 2026-11-23~~ — swept: stale (8d old, first seen 2026-11-24)
 
-- [ ] https://www.linkedin.com/jobs/view/4493685947/ | IONIS Education Group | Chargé de communication/ Community manager F/H | Paris, France | note: query: tu búsqueda abierta / ats api: active
-- [ ] https://www.linkedin.com/jobs/view/4493614675/ | QURECA SPAIN | Quantum Content Manager and Trainer | Spain (Remote) | note: query: community · EU remote / ats api: active
+- [x] ~~https://www.linkedin.com/jobs/view/4493685947/ | IONIS Education Group | Chargé de communication/ Community manager F/H | Paris, France | note: query: tu búsqueda abierta / ats api: active~~ — swept: stale (8d old, first seen 2026-11-24)
+- [x] ~~https://www.linkedin.com/jobs/view/4493614675/ | QURECA SPAIN | Quantum Content Manager and Trainer | Spain (Remote) | note: query: community · EU remote / ats api: active~~ — swept: stale (8d old, first seen 2026-11-24)
 - [x] ~~https://www.linkedin.com/jobs/view/4494315634/ | YOFC | Social Media Content Manager | Malta (Remote) | note: query: social/content · EU remote / ats api: active~~ — closed: posting gone (LinkedIn shows "No longer accepting applications" and no apply control)
 
-- [ ] https://www.linkedin.com/jobs/view/4494125735/ | Trade Nation | EU Social Media Manager | Poland (Remote) | note: query: tu búsqueda abierta · también en: Germany (Remote) / ats api: active
-- [ ] https://www.linkedin.com/jobs/view/4493006269/ | Puffy | CRO Content Manager, AI First | France (Remote) | note: query: social/content · EU remote · también en: Spain (Remote) · Portugal (Remote) · Italy (Remote) · Romania (Remote) / ats api: active
+- [x] ~~https://www.linkedin.com/jobs/view/4494125735/ | Trade Nation | EU Social Media Manager | Poland (Remote) | note: query: tu búsqueda abierta · también en: Germany (Remote) / ats api: active~~ — swept: stale (8d old, first seen 2026-11-24)
+- [x] ~~https://www.linkedin.com/jobs/view/4493006269/ | Puffy | CRO Content Manager, AI First | France (Remote) | note: query: social/content · EU remote · también en: Spain (Remote) · Portugal (Remote) · Italy (Remote) · Romania (Remote) / ats api: active~~ — swept: stale (8d old, first seen 2026-11-24)
 - [x] ~~https://www.linkedin.com/jobs/view/4494332306/ | YOFC | Social Media Content Manager Specialist | Latvia (Remote) | note: query: community/social · France / ats api: active~~ — closed: posting gone (LinkedIn shows "No longer accepting applications" and no apply control)
 
-- [ ] https://www.welcometothejungle.com/en/companies/exod/jobs/responsable-communaute-experience-joueurs_montpellier | Exod | Responsable communauté & support joueurs | Montpellier, France | 30000-40000 EUR | posted: 2026-11-24
+- [x] ~~https://www.welcometothejungle.com/en/companies/exod/jobs/responsable-communaute-experience-joueurs_montpellier | Exod | Responsable communauté & support joueurs | Montpellier, France | 30000-40000 EUR | posted: 2026-11-24~~ — swept: stale (8d old, first seen 2026-11-24)
 
-- [ ] https://www.linkedin.com/jobs/view/4494730075/ | Contabo | Social Media & Content Manager (all genders)(EN) | Germany (Remote) | note: query: community · EU remote / ats api: active
-- [ ] https://www.linkedin.com/jobs/view/4494394785/ | Contabo | Social Media & Content Manager (all genders) | Germany (Remote) | note: query: community · EU remote / ats api: active
+- [x] ~~https://www.linkedin.com/jobs/view/4494730075/ | Contabo | Social Media & Content Manager (all genders)(EN) | Germany (Remote) | note: query: community · EU remote / ats api: active~~ — swept: stale (8d old, first seen 2026-11-24)
+- [x] ~~https://www.linkedin.com/jobs/view/4494394785/ | Contabo | Social Media & Content Manager (all genders) | Germany (Remote) | note: query: community · EU remote / ats api: active~~ — swept: stale (8d old, first seen 2026-11-24)
 
-- [ ] https://recruiting.paylocity.com/Recruiting/Jobs/Details/4583833 | Girl Scouts In The Heart Of PA | Membership & Community Engagement Specialist | Must Live in the State College/Williamsport PA Area, Remote | posted: 2026-11-24
-- [ ] https://apply.workable.com/j/69F97B4EAB | Trade Nation | EU Social Media Manager | Germany · Poland · Remote | posted: 2026-11-24
+- [x] ~~https://recruiting.paylocity.com/Recruiting/Jobs/Details/4583833 | Girl Scouts In The Heart Of PA | Membership & Community Engagement Specialist | Must Live in the State College/Williamsport PA Area, Remote | posted: 2026-11-24~~ — swept: stale (8d old, first seen 2026-11-25)
+- [x] ~~https://apply.workable.com/j/69F97B4EAB | Trade Nation | EU Social Media Manager | Germany · Poland · Remote | posted: 2026-11-24~~ — swept: stale (8d old, first seen 2026-11-25)
 
-- [ ] https://job-boards.greenhouse.io/okx/jobs/8214022003 | OKX | Community Manager | Poland (Remote); Sliema, Malta | posted: 2026-11-25
-- [ ] https://weworkremotely.com/remote-jobs/mercury-head-of-social-community | Mercury | Head of Social & Community | Anywhere in the World | posted: 2026-11-25
+- [x] ~~https://job-boards.greenhouse.io/okx/jobs/8214022003 | OKX | Community Manager | Poland (Remote); Sliema, Malta | posted: 2026-11-25~~ — swept: stale (8d old, first seen 2026-11-25)
+- [x] ~~https://weworkremotely.com/remote-jobs/mercury-head-of-social-community | Mercury | Head of Social & Community | Anywhere in the World | posted: 2026-11-25~~ — swept: stale (8d old, first seen 2026-11-25)
 
-- [ ] https://www.linkedin.com/jobs/view/4494171056/ | AdVini | Community Manager & Assistant(e) Marketing en apprentissage (H/F) | Vic-la-Gardiole, Occitanie, France | note: linkedin id 4494171056 >= 4300000000
-- [ ] https://www.linkedin.com/jobs/view/4494616300/ | NICOT ENTREPRISES | Community Manager/Employé polyvalent F/H | Quimper, Brittany, France | note: ats api: active
+- [x] ~~https://www.linkedin.com/jobs/view/4494171056/ | AdVini | Community Manager & Assistant(e) Marketing en apprentissage (H/F) | Vic-la-Gardiole, Occitanie, France | note: linkedin id 4494171056 >= 4300000000~~ — swept: stale (8d old, first seen 2026-11-25)
+- [x] ~~https://www.linkedin.com/jobs/view/4494616300/ | NICOT ENTREPRISES | Community Manager/Employé polyvalent F/H | Quimper, Brittany, France | note: ats api: active~~ — swept: stale (8d old, first seen 2026-11-25)
 
-- [ ] https://www.linkedin.com/jobs/view/4493082692/ | adaption | Community Programs Specialist | Dublin, Ireland (Remote) | note: query: tu búsqueda abierta · también en: Berlin, Germany (Remote) / ats api: active
-- [ ] https://www.linkedin.com/jobs/view/4494786805/ | implid | Community Manager H/F | Lyon, France (Hybrid) | note: query: tu búsqueda abierta / ats api: active
-- [ ] https://www.linkedin.com/jobs/view/4494919365/ | Jobgether | Senior Community & Communications Manager | Spain (Remote) | note: query: tu búsqueda abierta · también en: Netherlands (Remote) / ats api: active
+- [x] ~~https://www.linkedin.com/jobs/view/4493082692/ | adaption | Community Programs Specialist | Dublin, Ireland (Remote) | note: query: tu búsqueda abierta · también en: Berlin, Germany (Remote) / ats api: active~~ — swept: stale (8d old, first seen 2026-11-25)
+- [x] ~~https://www.linkedin.com/jobs/view/4494786805/ | implid | Community Manager H/F | Lyon, France (Hybrid) | note: query: tu búsqueda abierta / ats api: active~~ — closed: posting gone (LinkedIn shows "No longer accepting applications" and no apply control)
+- [x] ~~https://www.linkedin.com/jobs/view/4494919365/ | Jobgether | Senior Community & Communications Manager | Spain (Remote) | note: query: tu búsqueda abierta · también en: Netherlands (Remote) / ats api: active~~ — closed: posting gone (ATS API 404 — posting removed)
 - [x] ~~https://www.linkedin.com/jobs/view/4493035795/ | PLAYERSBEST | Senior Social Media Manager | European Union (Remote) | note: query: social/content · EU remote / ats api: active~~ — closed: posting gone (LinkedIn shows "No longer accepting applications" and no apply control)
-- [ ] https://www.linkedin.com/jobs/view/4494914546/ | Jobgether | Community Lead & Talent Acquisition Advisor - DACH | Germany (Remote) | note: query: community · EU remote · también en: Austria (Remote) / ats api: active
-- [ ] https://www.linkedin.com/jobs/view/4494758833/ | WAFTAI | Communications Manager/Responsable communications | Brey-et-Maison-du-Bois, France | note: query: community · EU remote / ats api: active
-- [ ] https://www.linkedin.com/jobs/view/4492939428/ | Zebra BI | Marketing Content Manager | European Union (Remote) | note: query: social/content · EU remote / ats api: active
+- [x] ~~https://www.linkedin.com/jobs/view/4494914546/ | Jobgether | Community Lead & Talent Acquisition Advisor - DACH | Germany (Remote) | note: query: community · EU remote · también en: Austria (Remote) / ats api: active~~ — closed: posting gone (LinkedIn shows "No longer accepting applications" and no apply control)
+- [x] ~~https://www.linkedin.com/jobs/view/4494758833/ | WAFTAI | Communications Manager/Responsable communications | Brey-et-Maison-du-Bois, France | note: query: community · EU remote / ats api: active~~ — swept: stale (8d old, first seen 2026-11-25)
+- [x] ~~https://www.linkedin.com/jobs/view/4492939428/ | Zebra BI | Marketing Content Manager | European Union (Remote) | note: query: social/content · EU remote / ats api: active~~ — swept: stale (8d old, first seen 2026-11-25)
 
-- [ ] https://jobs.ashbyhq.com/yadda/3223d533-0b43-4f00-8a59-2180d4d147da | Yadda | Senior Community Manager | Remote, worldwide (some countries excluded) | note: ats api: active
-- [ ] https://apply.workable.com/followloop/j/35058818A9 | LOOP | Community Manager, Italian Speaker (Freelance) | Remote, Austria | note: ats api: active
-- [ ] https://workingames.com/jobs/community-manager-gatoinary-games-4752707 | Gatoinary Games | Community Manager | Remote | note: datePosted 2026-10-27
-- [ ] https://workingames.com/jobs/community-manager-brickworks-games-5275469 | Brickworks Games | Community Manager | Limassol, Cyprus (remote not stated) | note: datePosted 2026-11-22
+- [x] ~~https://jobs.ashbyhq.com/yadda/3223d533-0b43-4f00-8a59-2180d4d147da | Yadda | Senior Community Manager | Remote, worldwide (some countries excluded) | note: ats api: active~~ — swept: stale (8d old, first seen 2026-11-25)
+- [x] ~~https://apply.workable.com/followloop/j/35058818A9 | LOOP | Community Manager, Italian Speaker (Freelance) | Remote, Austria | note: ats api: active~~ — closed: posting gone (ATS API 404 — posting removed)
+- [x] ~~https://workingames.com/jobs/community-manager-gatoinary-games-4752707 | Gatoinary Games | Community Manager | Remote | note: datePosted 2026-10-27~~ — swept: stale (8d old, first seen 2026-11-25)
+- [x] ~~https://workingames.com/jobs/community-manager-brickworks-games-5275469 | Brickworks Games | Community Manager | Limassol, Cyprus (remote not stated) | note: datePosted 2026-11-22~~ — swept: stale (8d old, first seen 2026-11-25)
 
-- [ ] https://startup.jobs/social-content-manager-brand-community-h-company-10772179 | H Company | Social Content Manager - Brand & Community | Paris, France | posted: 2026-11-13
+- [x] ~~https://startup.jobs/social-content-manager-brand-community-h-company-10772179 | H Company | Social Content Manager - Brand & Community | Paris, France | posted: 2026-11-13~~ — swept: stale (8d old, first seen 2026-11-25)
 
-- [ ] https://www.careersincreative.com/jobs/51775-topdeck-productions-experienced-community-manager | Topdeck Productions | Experienced Community Manager | Fully remote (contract, anywhere) | note: datePosted 2026-11-16
-- [ ] https://freehire.me/jobs/remote-community-manager-gaming-en-fr-or-de-the-hive-jt5pobpj | The Hive | Remote Community Manager - Gaming (EN/FR or DE) | Remote, Europe (freelance) | note: datePosted 2026-11-19
-- [ ] https://jobpilot.suxrobgm.net/jobs/professional-sh1tposter-social-and-community-manager-at-panic-stations-33fb01 | Panic Stations | Professional Sh1tposter (Social and Community Manager) | Remote, UK (3-month contract) | note: datePosted 2026-11-18
+- [x] ~~https://www.careersincreative.com/jobs/51775-topdeck-productions-experienced-community-manager | Topdeck Productions | Experienced Community Manager | Fully remote (contract, anywhere) | note: datePosted 2026-11-16~~ — swept: stale (8d old, first seen 2026-11-25)
+- [x] ~~https://freehire.me/jobs/remote-community-manager-gaming-en-fr-or-de-the-hive-jt5pobpj | The Hive | Remote Community Manager - Gaming (EN/FR or DE) | Remote, Europe (freelance) | note: datePosted 2026-11-19~~ — swept: stale (8d old, first seen 2026-11-25)
+- [x] ~~https://jobpilot.suxrobgm.net/jobs/professional-sh1tposter-social-and-community-manager-at-panic-stations-33fb01 | Panic Stations | Professional Sh1tposter (Social and Community Manager) | Remote, UK (3-month contract) | note: datePosted 2026-11-18~~ — swept: stale (8d old, first seen 2026-11-25)
 
-- [ ] https://startup.jobs/social-media-content-manager-all-genders-contabo-gmbh-10881197 | Contabo GmbH | Social Media & Content Manager (all genders) | Remote, Germany | posted: 2026-11-24
+- [x] ~~https://startup.jobs/social-media-content-manager-all-genders-contabo-gmbh-10881197 | Contabo GmbH | Social Media & Content Manager (all genders) | Remote, Germany | posted: 2026-11-24~~ — swept: stale (8d old, first seen 2026-11-25)
 
-- [ ] https://hitmarker.net/jobs/angry-mob-games-social-media-manager-content-creator-5206356 | Angry Mob Games | Social Media Manager / Content Creator (part-time) | Remote (Anywhere), HQ Barcelona | note: datePosted 2026-10-13
-- [ ] https://workingames.com/jobs/community-manager-grimlore-games-4585064 | Grimlore Games | Community Manager | Munich, Germany (remote status unconfirmed) | note: datePosted 2026-11-02
+- [x] ~~https://hitmarker.net/jobs/angry-mob-games-social-media-manager-content-creator-5206356 | Angry Mob Games | Social Media Manager / Content Creator (part-time) | Remote (Anywhere), HQ Barcelona | note: datePosted 2026-10-13~~ — swept: stale (8d old, first seen 2026-11-25)
+- [x] ~~https://workingames.com/jobs/community-manager-grimlore-games-4585064 | Grimlore Games | Community Manager | Munich, Germany (remote status unconfirmed) | note: datePosted 2026-11-02~~ — swept: stale (8d old, first seen 2026-11-25)
 
-- [ ] https://weworkremotely.com/remote-jobs/anthropic-community-engagement-manager-data-centres-canada | Anthropic | Community Engagement Manager, Data Centres (Canada) | Anywhere in the World | posted: 2026-11-25
-- [ ] https://weworkremotely.com/remote-jobs/anthropic-community-engagement-manager-data-centres-australia | Anthropic | Community Engagement Manager, Data Centres (Australia) | Anywhere in the World | posted: 2026-11-25
+- [x] ~~https://weworkremotely.com/remote-jobs/anthropic-community-engagement-manager-data-centres-canada | Anthropic | Community Engagement Manager, Data Centres (Canada) | Anywhere in the World | posted: 2026-11-25~~ — swept: stale (8d old, first seen 2026-11-25)
+- [x] ~~https://weworkremotely.com/remote-jobs/anthropic-community-engagement-manager-data-centres-australia | Anthropic | Community Engagement Manager, Data Centres (Australia) | Anywhere in the World | posted: 2026-11-25~~ — swept: stale (8d old, first seen 2026-11-25)
 
-- [ ] https://workingames.com/jobs/community-manager-panic-stations-5072119 | Panic Stations | Community Manager | Remote, United Kingdom / Europe | note: datePosted 2026-11-16
-- [ ] https://workingames.com/jobs/community-manager-entity-games-4603881 | Entity Games | Senior Community Manager | Remote, Dublin, Ireland | note: datePosted 2026-11-03
+- [x] ~~https://workingames.com/jobs/community-manager-panic-stations-5072119 | Panic Stations | Community Manager | Remote, United Kingdom / Europe | note: datePosted 2026-11-16~~ — swept: stale (8d old, first seen 2026-11-25)
+- [x] ~~https://workingames.com/jobs/community-manager-entity-games-4603881 | Entity Games | Senior Community Manager | Remote, Dublin, Ireland | note: datePosted 2026-11-03~~ — swept: stale (8d old, first seen 2026-11-25)
 
-- [ ] https://www.jobsinuk.app/job/ashby-community-lead-talent-acquisition-advisor-emea-remote | Ashby | Community Lead & Talent Acquisition Advisor - EMEA | Remote, UK | note: datePosted 2026-11-24
+- [x] ~~https://www.jobsinuk.app/job/ashby-community-lead-talent-acquisition-advisor-emea-remote | Ashby | Community Lead & Talent Acquisition Advisor - EMEA | Remote, UK | note: datePosted 2026-11-24~~ — swept: stale (8d old, first seen 2026-11-25)
 
-- [ ] https://hitmarker.net/jobs/acend-club-social-media-manager-esports-5538167 | Acend Club | Social Media Manager ESPORTS | Remote (Europe) / Sofia, Bulgaria | note: datePosted 2026-11-09
-- [ ] https://hitmarker.net/jobs/skinscanner-gg-social-media-manager-content-producer-5622237 | SkinScanner.GG | Social Media Manager & Content Producer | Remote (Europe / UK) | note: datePosted 2026-11-16
-- [ ] https://hitmarker.net/jobs/k2-social-media-manager-5430981 | K2 | Social Media Manager | Remote (Europe) | note: datePosted 2026-10-29
-- [ ] https://hitmarker.net/jobs/faceit-social-community-specialist-overwatch-5584818 | FACEIT | Social & Community Specialist (Overwatch) | Remote (Anywhere) | note: datePosted 2026-11-12
+- [x] ~~https://hitmarker.net/jobs/acend-club-social-media-manager-esports-5538167 | Acend Club | Social Media Manager ESPORTS | Remote (Europe) / Sofia, Bulgaria | note: datePosted 2026-11-09~~ — swept: stale (8d old, first seen 2026-11-25)
+- [x] ~~https://hitmarker.net/jobs/skinscanner-gg-social-media-manager-content-producer-5622237 | SkinScanner.GG | Social Media Manager & Content Producer | Remote (Europe / UK) | note: datePosted 2026-11-16~~ — swept: stale (8d old, first seen 2026-11-25)
+- [x] ~~https://hitmarker.net/jobs/k2-social-media-manager-5430981 | K2 | Social Media Manager | Remote (Europe) | note: datePosted 2026-10-29~~ — swept: stale (8d old, first seen 2026-11-25)
+- [x] ~~https://hitmarker.net/jobs/faceit-social-community-specialist-overwatch-5584818 | FACEIT | Social & Community Specialist (Overwatch) | Remote (Anywhere) | note: datePosted 2026-11-12~~ — swept: stale (8d old, first seen 2026-11-25)
 
-- [ ] https://www.linkedin.com/jobs/view/social-media-manager-content-producer-at-skinscanner-gg-4491297856 | SkinScanner.GG | Social Media Manager & Content Producer | Remote worldwide (CET hours) | note: linkedin id 4491297856 >= 4300000000
+- [x] ~~https://www.linkedin.com/jobs/view/social-media-manager-content-producer-at-skinscanner-gg-4491297856 | SkinScanner.GG | Social Media Manager & Content Producer | Remote worldwide (CET hours) | note: linkedin id 4491297856 >= 4300000000~~ — swept: stale (8d old, first seen 2026-11-26)
 
-- [ ] https://dynamitejobs.com/company/tekmetric/remote-job/community-manager | Tekmetric | Community Manager | Remote | note: datePosted 2026-11-23
-- [ ] https://dynamitejobs.com/company/boulevard/remote-job/community-manager | Boulevard | Community Manager | Remote | note: datePosted 2026-11-23
-- [ ] https://dynamitejobs.com/company/crossfit/remote-job/director-community-marketing | CrossFit | Director, Community Marketing | Remote | note: datePosted 2026-11-23
+- [x] ~~https://dynamitejobs.com/company/tekmetric/remote-job/community-manager | Tekmetric | Community Manager | Remote | note: datePosted 2026-11-23~~ — swept: stale (8d old, first seen 2026-11-26)
+- [x] ~~https://dynamitejobs.com/company/boulevard/remote-job/community-manager | Boulevard | Community Manager | Remote | note: datePosted 2026-11-23~~ — swept: stale (8d old, first seen 2026-11-26)
+- [x] ~~https://dynamitejobs.com/company/crossfit/remote-job/director-community-marketing | CrossFit | Director, Community Marketing | Remote | note: datePosted 2026-11-23~~ — swept: stale (8d old, first seen 2026-11-26)
 
-- [ ] https://www.humanresourcesjobs.app/job/ashby-community-lead-talent-acquisition-advisor-emea-remote-uk | Ashby | Community Lead & Talent Acquisition Advisor - EMEA | Remote, UK / EMEA (listed 2026-11-24) | note: datePosted 2026-11-24
-- [ ] https://freehire.me/jobs/senior-field-marketing-community-manager-emea-together-ai-ah7bd3j2 | Together AI | Senior Field Marketing & Community Manager EMEA | London, UK (EMEA travel; posted 2026-10-30) | note: datePosted 2026-10-30
-- [ ] https://workingames.com/jobs/community-manager-eipix-entertainment-4775523 | Eipix Entertainment | Community Manager | Novi Sad, Serbia (remote not stated) | note: datePosted 2026-11-08
-- [ ] https://workingames.com/jobs/community-manager-lighthouse-games-4615236 | Lighthouse Games | Senior Community Manager | Royal Leamington Spa, UK (remote not stated) | note: datePosted 2026-11-03
+- [x] ~~https://www.humanresourcesjobs.app/job/ashby-community-lead-talent-acquisition-advisor-emea-remote-uk | Ashby | Community Lead & Talent Acquisition Advisor - EMEA | Remote, UK / EMEA (listed 2026-11-24) | note: datePosted 2026-11-24~~ — swept: stale (8d old, first seen 2026-11-26)
+- [x] ~~https://freehire.me/jobs/senior-field-marketing-community-manager-emea-together-ai-ah7bd3j2 | Together AI | Senior Field Marketing & Community Manager EMEA | London, UK (EMEA travel; posted 2026-10-30) | note: datePosted 2026-10-30~~ — swept: stale (8d old, first seen 2026-11-26)
+- [x] ~~https://workingames.com/jobs/community-manager-eipix-entertainment-4775523 | Eipix Entertainment | Community Manager | Novi Sad, Serbia (remote not stated) | note: datePosted 2026-11-08~~ — swept: stale (8d old, first seen 2026-11-26)
+- [x] ~~https://workingames.com/jobs/community-manager-lighthouse-games-4615236 | Lighthouse Games | Senior Community Manager | Royal Leamington Spa, UK (remote not stated) | note: datePosted 2026-11-03~~ — swept: stale (8d old, first seen 2026-11-26)
 
-- [ ] https://www.linkedin.com/jobs/view/4486753952 | Zexter | Community Manager | Remote Spain | note: linkedin id 4486753952 >= 4300000000
-- [ ] https://www.linkedin.com/jobs/view/4479820731/ | SlashData | Growth Marketer and Community Builder, Developer Nation | Remote Europe | note: ats api: active
-- [ ] https://freehire.me/jobs/marketing-community-lead-manpower-espana-hfrpyxmh | Manpower España | Community Lead, EMEA (18-month contract) | Madrid / Europe | note: datePosted 2026-11-12
+- [x] ~~https://www.linkedin.com/jobs/view/4486753952 | Zexter | Community Manager | Remote Spain | note: linkedin id 4486753952 >= 4300000000~~ — swept: stale (8d old, first seen 2026-11-26)
+- [x] ~~https://www.linkedin.com/jobs/view/4479820731/ | SlashData | Growth Marketer and Community Builder, Developer Nation | Remote Europe | note: ats api: active~~ — closed: posting gone (LinkedIn shows "No longer accepting applications" and no apply control)
+- [x] ~~https://freehire.me/jobs/marketing-community-lead-manpower-espana-hfrpyxmh | Manpower España | Community Lead, EMEA (18-month contract) | Madrid / Europe | note: datePosted 2026-11-12~~ — swept: stale (8d old, first seen 2026-11-26)
 
-- [ ] https://www.linkedin.com/jobs/view/head-of-community-emea-at-openai-4487974773 | OpenAI | Head of Community, EMEA | Berlin, Germany (remote not stated) | note: linkedin id 4487974773 >= 4300000000
+- [x] ~~https://www.linkedin.com/jobs/view/head-of-community-emea-at-openai-4487974773 | OpenAI | Head of Community, EMEA | Berlin, Germany (remote not stated) | note: linkedin id 4487974773 >= 4300000000~~ — swept: stale (8d old, first seen 2026-11-26)
 
-- [ ] https://job-boards.greenhouse.io/bpcs/jobs/8417826 | bpcs | Social Media Manager | Remote · Remote | posted: 2026-11-25
-- [ ] https://jobs.lever.co/jobgether/23015617-671a-4a0a-b281-6acc547b12ac | jobgether | Senior Community & Communications Manager | Netherlands; Remote | posted: 2026-11-25
-- [ ] https://jobs.lever.co/jobgether/349eaed7-93de-4341-8209-97c84150301e | jobgether | Senior Community & Communications Manager | Spain; Remote | posted: 2026-11-25
-- [ ] https://jobs.lever.co/jobgether/68e8c94e-2594-4533-b2a3-33c4bdb91246 | jobgether | Senior Community & Communications Manager | UK; Remote | posted: 2026-11-25
-- [ ] https://jobs.lever.co/jobgether/3164380d-9ec7-4b36-b006-be6aada65ba3 | jobgether | Community Lead & Talent Acquisition Advisor - DACH | Switzerland; Remote | posted: 2026-11-25
-- [ ] https://jobs.lever.co/jobgether/0fefd3ba-c247-4836-8e5d-bc91446c7f63 | jobgether | Community Lead & Talent Acquisition Advisor - DACH | Germany; Remote | posted: 2026-11-25
-- [ ] https://jobs.lever.co/jobgether/de67e182-c131-4d03-8543-3420ba34a422 | jobgether | Community Lead & Talent Acquisition Advisor - DACH | Austria; Remote | posted: 2026-11-25
-- [ ] https://jobs.lever.co/jobgether/3d846e38-0866-4b9f-94f3-e35aac5874e6 | jobgether | Head of Social Media & Strategist | South Africa; Remote | posted: 2026-11-25
-- [ ] https://mc.linkedin.com/jobs/view/brand-marketing-communications-manager-at-giraudi-group-4494127576 | Giraudi Group | Brand Marketing & Communications Manager
+- [x] ~~https://job-boards.greenhouse.io/bpcs/jobs/8417826 | bpcs | Social Media Manager | Remote · Remote | posted: 2026-11-25~~ — swept: stale (8d old, first seen 2026-11-26)
+- [x] ~~https://jobs.lever.co/jobgether/23015617-671a-4a0a-b281-6acc547b12ac | jobgether | Senior Community & Communications Manager | Netherlands; Remote | posted: 2026-11-25~~ — swept: stale (8d old, first seen 2026-11-26)
+- [x] ~~https://jobs.lever.co/jobgether/349eaed7-93de-4341-8209-97c84150301e | jobgether | Senior Community & Communications Manager | Spain; Remote | posted: 2026-11-25~~ — swept: stale (8d old, first seen 2026-11-26)
+- [x] ~~https://jobs.lever.co/jobgether/68e8c94e-2594-4533-b2a3-33c4bdb91246 | jobgether | Senior Community & Communications Manager | UK; Remote | posted: 2026-11-25~~ — swept: stale (8d old, first seen 2026-11-26)
+- [x] ~~https://jobs.lever.co/jobgether/3164380d-9ec7-4b36-b006-be6aada65ba3 | jobgether | Community Lead & Talent Acquisition Advisor - DACH | Switzerland; Remote | posted: 2026-11-25~~ — swept: stale (8d old, first seen 2026-11-26)
+- [x] ~~https://jobs.lever.co/jobgether/0fefd3ba-c247-4836-8e5d-bc91446c7f63 | jobgether | Community Lead & Talent Acquisition Advisor - DACH | Germany; Remote | posted: 2026-11-25~~ — swept: stale (8d old, first seen 2026-11-26)
+- [x] ~~https://jobs.lever.co/jobgether/de67e182-c131-4d03-8543-3420ba34a422 | jobgether | Community Lead & Talent Acquisition Advisor - DACH | Austria; Remote | posted: 2026-11-25~~ — swept: stale (8d old, first seen 2026-11-26)
+- [x] ~~https://jobs.lever.co/jobgether/3d846e38-0866-4b9f-94f3-e35aac5874e6 | jobgether | Head of Social Media & Strategist | South Africa; Remote | posted: 2026-11-25~~ — swept: stale (8d old, first seen 2026-11-26)
+- [x] ~~https://mc.linkedin.com/jobs/view/brand-marketing-communications-manager-at-giraudi-group-4494127576 | Giraudi Group | Brand Marketing & Communications Manager~~ — swept: stale (8d old, first seen 2026-11-26)
 
-- [ ] https://himalayas.app/companies/ecomseo/jobs/ai-social-media-manager-remote-latam?utm_source=api | EcomSEO | AI Social Media Manager (Remote, LATAM) | Remote (worldwide) | posted: 2026-11-26
+- [x] ~~https://himalayas.app/companies/ecomseo/jobs/ai-social-media-manager-remote-latam?utm_source=api | EcomSEO | AI Social Media Manager (Remote, LATAM) | Remote (worldwide) | posted: 2026-11-26~~ — swept: stale (8d old, first seen 2026-11-26)
 
-- [ ] https://startup.jobs/social-media-manager-blueprint-technologies-10890200 | Blueprint Technologies | Social Media Manager | Remote | posted: 2026-11-25
+- [x] ~~https://startup.jobs/social-media-manager-blueprint-technologies-10890200 | Blueprint Technologies | Social Media Manager | Remote | posted: 2026-11-25~~ — swept: stale (8d old, first seen 2026-11-26)
 
-- [ ] https://jobs.ashbyhq.com/partyhat/8c1bed00-7cde-4c97-840a-0c2a0aaad9d8 | Partyhat | Social Media Manager | Remote | note: ats api: active
+- [x] ~~https://jobs.ashbyhq.com/partyhat/8c1bed00-7cde-4c97-840a-0c2a0aaad9d8 | Partyhat | Social Media Manager | Remote | note: ats api: active~~ — swept: stale (8d old, first seen 2026-11-26)
 
-- [ ] https://freehire.me/jobs/remote-social-media-manager-emea-for-ai-brand-growth-pragmatike-rl4ktehw | Pragmatike | Social Media Manager (EMEA) for AI Brand Growth | Remote (CET) | note: datePosted 2026-11-05
+- [x] ~~https://freehire.me/jobs/remote-social-media-manager-emea-for-ai-brand-growth-pragmatike-rl4ktehw | Pragmatike | Social Media Manager (EMEA) for AI Brand Growth | Remote (CET) | note: datePosted 2026-11-05~~ — swept: stale (8d old, first seen 2026-11-27)
 
-- [ ] https://thehive.games/job/topdeck-productions-experienced-community-manager | Topdeck Productions | Experienced Community Manager | Fully remote; London, UK | note: datePosted 2026-11-16
-- [ ] https://thehive.games/job/panic-stations-professional-sh1tposter-social-and-community-manager | Panic Stations | Professional Sh1tposter (Social and Community Manager), 3-month contract | Remote (UK only) | note: datePosted 2026-11-16
+- [x] ~~https://thehive.games/job/topdeck-productions-experienced-community-manager | Topdeck Productions | Experienced Community Manager | Fully remote; London, UK | note: datePosted 2026-11-16~~ — swept: stale (8d old, first seen 2026-11-27)
+- [x] ~~https://thehive.games/job/panic-stations-professional-sh1tposter-social-and-community-manager | Panic Stations | Professional Sh1tposter (Social and Community Manager), 3-month contract | Remote (UK only) | note: datePosted 2026-11-16~~ — swept: stale (8d old, first seen 2026-11-27)
 
-- [ ] https://job-boards.greenhouse.io/monzo/jobs/8414122 | monzo | Social Content Manager | Cardiff, London or Remote (UK) | posted: 2026-11-26
-- [ ] https://join.com/companies/culinary-agencyfr/16988681 | culinary-agencyfr | Social Media Manager – Gastronomie & Hospitality (H/F) | Lyon, France (hybrid) | posted: 2026-11-26
-- [ ] https://jobs.ashbyhq.com/cosuno/cef58f9d-3b4c-49b4-a343-83c17adee058 | cosuno | Organic Growth & Content Manager | Berlin/Remote · Berlin · Germany | 60000-75000 EUR | posted: 2026-11-26
+- [x] ~~https://job-boards.greenhouse.io/monzo/jobs/8414122 | monzo | Social Content Manager | Cardiff, London or Remote (UK) | posted: 2026-11-26~~ — closed: posting gone (ATS API 404 — posting removed)
+- [x] ~~https://join.com/companies/culinary-agencyfr/16988681 | culinary-agencyfr | Social Media Manager – Gastronomie & Hospitality (H/F) | Lyon, France (hybrid) | posted: 2026-11-26~~ — swept: stale (8d old, first seen 2026-11-27)
+- [x] ~~https://jobs.ashbyhq.com/cosuno/cef58f9d-3b4c-49b4-a343-83c17adee058 | cosuno | Organic Growth & Content Manager | Berlin/Remote · Berlin · Germany | 60000-75000 EUR | posted: 2026-11-26~~ — swept: stale (8d old, first seen 2026-11-27)
 
-- [ ] https://jobs.ashbyhq.com/firstwork/ee77bd9c-a4e8-495f-a9f8-c5a0ba8a2c6b | FirstWork | Content & Community Manager, Europe | UK / Europe | note: ats api: active
-- [ ] https://www.linkedin.com/jobs/view/4494908195/ | OKX | Community Manager (Remote Poland) | Remote Poland | note: ats api: active
+- [x] ~~https://jobs.ashbyhq.com/firstwork/ee77bd9c-a4e8-495f-a9f8-c5a0ba8a2c6b | FirstWork | Content & Community Manager, Europe | UK / Europe | note: ats api: active~~ — swept: stale (8d old, first seen 2026-11-27)
+- [x] ~~https://www.linkedin.com/jobs/view/4494908195/ | OKX | Community Manager (Remote Poland) | Remote Poland | note: ats api: active~~ — swept: stale (8d old, first seen 2026-11-27)
 
 - [x] ~~https://www.linkedin.com/jobs/view/4493888182/ | Noxtua | Social Media Manager (m/f/d) / Legal AI Tech Scale-Up /Full Remote | Germany | note: ats api: active~~ — swept: location (Germany)
-- [ ] https://www.linkedin.com/jobs/view/4495803421/ | JAB | Brand Experience & Community Lead | Sales Performance. — Paris, Île-de-France, France | note: linkedin id 4495803421 >= 4300000000
+- [x] ~~https://www.linkedin.com/jobs/view/4495803421/ | JAB | Brand Experience & Community Lead | Sales Performance. — Paris, Île-de-France, France | note: linkedin id 4495803421 >= 4300000000~~ — swept: stale (8d old, first seen 2026-11-27)
 
-- [ ] https://freehire.me/jobs/senior-community-manager-hyperhug-ccwopqx6 | HYPERHUG | Senior Community Manager | Remote - Worldwide (Cyprus HQ) | note: datePosted 2026-11-23
+- [x] ~~https://freehire.me/jobs/senior-community-manager-hyperhug-ccwopqx6 | HYPERHUG | Senior Community Manager | Remote - Worldwide (Cyprus HQ) | note: datePosted 2026-11-23~~ — swept: stale (8d old, first seen 2026-11-27)
 
-- [ ] https://www.linkedin.com/jobs/view/4493880629/ | Manpower France | Community Manager & Content Creator Luxury Lifestyle H/F | Moûtiers, Auvergne-Rhône-Alpes, France | note: ats api: active
+- [x] ~~https://www.linkedin.com/jobs/view/4493880629/ | Manpower France | Community Manager & Content Creator Luxury Lifestyle H/F | Moûtiers, Auvergne-Rhône-Alpes, France | note: ats api: active~~ — closed: posting gone (LinkedIn shows "No longer accepting applications" and no apply control)
 
-- [ ] https://www.linkedin.com/jobs/view/4494979131/ | Ahead | Brand & Community Marketing Manager - France | France market (Berlin / Hamburg) | note: ats api: active
+- [x] ~~https://www.linkedin.com/jobs/view/4494979131/ | Ahead | Brand & Community Marketing Manager - France | France market (Berlin / Hamburg) | note: ats api: active~~ — swept: stale (8d old, first seen 2026-11-27)
 
-- [ ] https://gamejobs.co/Professional-Sh1tposter-Social-and-Community-Manager-at-Panic-Stations | Panic Stations | Professional Sh1tposter (Social and Community Manager) | Remote (UK), 3-month contract | note: datePosted 2026-11-16
+- [x] ~~https://gamejobs.co/Professional-Sh1tposter-Social-and-Community-Manager-at-Panic-Stations | Panic Stations | Professional Sh1tposter (Social and Community Manager) | Remote (UK), 3-month contract | note: datePosted 2026-11-16~~ — swept: stale (8d old, first seen 2026-11-27)
 
-- [ ] https://www.dreamworkhq.com/job/fe043b5e-68e8-4565-b088-2c71624261ad | Ashby | Community Lead & Talent Acquisition Advisor - DACH | Remote, Europe (German may be required) | note: datePosted 2026-11-23
-- [ ] https://standout.work/jobs/community-lead-talent-acquisition-advisor-emea-at-ashby | Ashby | Community Lead & Talent Acquisition Advisor - EMEA | Remote, EMEA | note: datePosted 2026-11-24
+- [x] ~~https://www.dreamworkhq.com/job/fe043b5e-68e8-4565-b088-2c71624261ad | Ashby | Community Lead & Talent Acquisition Advisor - DACH | Remote, Europe (German may be required) | note: datePosted 2026-11-23~~ — swept: stale (8d old, first seen 2026-11-27)
+- [x] ~~https://standout.work/jobs/community-lead-talent-acquisition-advisor-emea-at-ashby | Ashby | Community Lead & Talent Acquisition Advisor - EMEA | Remote, EMEA | note: datePosted 2026-11-24~~ — swept: stale (8d old, first seen 2026-11-27)
 
-- [ ] https://workingames.com/jobs/community-manager-just-won-t-die-4926566 | Just Won't Die | Senior Community Manager | Cambridge, United Kingdom (remote not stated) | note: datePosted 2026-10-28
+- [x] ~~https://workingames.com/jobs/community-manager-just-won-t-die-4926566 | Just Won't Die | Senior Community Manager | Cambridge, United Kingdom (remote not stated) | note: datePosted 2026-10-28~~ — swept: stale (8d old, first seen 2026-11-27)
 
 - [x] ~~https://www.linkedin.com/jobs/view/4494200062/ | NL BEAUTY | Head of Social (Remote) | Sofia, Sofia City, Bulgaria | note: ats api: active~~ — swept: location (Sofia, Sofia City, Bulgaria)
 
-- [ ] https://startup.jobs/community-manager-spotware-systems-10885616 | Spotware Systems | Community Manager | Remote | posted: 2026-11-25
+- [x] ~~https://startup.jobs/community-manager-spotware-systems-10885616 | Spotware Systems | Community Manager | Remote | posted: 2026-11-25~~ — swept: stale (8d old, first seen 2026-11-28)
 
-- [ ] https://workingames.com/jobs/community-manager-the-creative-assembly-4692925 | Creative Assembly | Associate Community Manager | UK (remote not stated) | note: datePosted 2026-11-05
+- [x] ~~https://workingames.com/jobs/community-manager-the-creative-assembly-4692925 | Creative Assembly | Associate Community Manager | UK (remote not stated) | note: datePosted 2026-11-05~~ — swept: stale (8d old, first seen 2026-11-28)
 
-- [ ] https://job-boards.greenhouse.io/alpaca/jobs/6272486004 | alpaca | Senior Communications Manager | Remote - America | posted: 2026-11-27
-- [ ] https://apply.workable.com/j/C876FEB641 | Acacia | Founding Membership & Community Lead | Nairobi, Kenya · Remote | posted: 2026-11-27
-- [ ] https://fr.linkedin.com/jobs/view/brand-experience-community-lead-at-jab-sales-performance-4495803421 | JAB - Sales Performance. | Brand Experience & Community Lead
+- [x] ~~https://job-boards.greenhouse.io/alpaca/jobs/6272486004 | alpaca | Senior Communications Manager | Remote - America | posted: 2026-11-27~~ — swept: stale (8d old, first seen 2026-11-28)
+- [x] ~~https://apply.workable.com/j/C876FEB641 | Acacia | Founding Membership & Community Lead | Nairobi, Kenya · Remote | posted: 2026-11-27~~ — swept: stale (8d old, first seen 2026-11-28)
+- [x] ~~https://fr.linkedin.com/jobs/view/brand-experience-community-lead-at-jab-sales-performance-4495803421 | JAB - Sales Performance. | Brand Experience & Community Lead~~ — swept: stale (8d old, first seen 2026-11-28)
 
-- [ ] https://www.linkedin.com/jobs/view/4495814704/ | Passtech Games | Community Manager (H/F/NB) | Villeurbanne, Auvergne-Rhône-Alpes, France | note: ats api: active
-- [ ] https://www.linkedin.com/jobs/view/4496004823/ | Harmattan AI | Digital Engagement Specialist | Paris, Île-de-France, France | note: linkedin id 4496004823 >= 4300000000
+- [x] ~~https://www.linkedin.com/jobs/view/4495814704/ | Passtech Games | Community Manager (H/F/NB) | Villeurbanne, Auvergne-Rhône-Alpes, France | note: ats api: active~~ — swept: stale (8d old, first seen 2026-11-28)
+- [x] ~~https://www.linkedin.com/jobs/view/4496004823/ | Harmattan AI | Digital Engagement Specialist | Paris, Île-de-France, France | note: linkedin id 4496004823 >= 4300000000~~ — closed: posting gone (LinkedIn shows "No longer accepting applications" and no apply control)
 
-- [ ] https://workingames.com/jobs/community-manager-brickworks-games-5445112 | Brickworks Games | Community Manager | Limassol, Cyprus (remote status unconfirmed) | note: datePosted 2026-11-27
+- [x] ~~https://workingames.com/jobs/community-manager-brickworks-games-5445112 | Brickworks Games | Community Manager | Limassol, Cyprus (remote status unconfirmed) | note: datePosted 2026-11-27~~ — swept: stale (8d old, first seen 2026-11-28)
 
-- [ ] https://www.linkedin.com/jobs/view/4485174613/ | Air Apps | Social Media Manager | Paris, Île-de-France, France | note: linkedin id 4485174613 >= 4300000000
+- [x] ~~https://www.linkedin.com/jobs/view/4485174613/ | Air Apps | Social Media Manager | Paris, Île-de-France, France | note: linkedin id 4485174613 >= 4300000000~~ — swept: stale (8d old, first seen 2026-11-28)
 
-- [ ] https://gamejobs.co/Senior-Community-Manager-at-Hyperhug | HyperHug | Senior Community Manager / Coordinator | Remote (also listed in Cyprus) | note: datePosted 2026-11-11
-- [ ] https://gamejobs.co/Community-Manager-at-Gatoinary-Games | Gatoinary Games | Community Manager | Remote | note: datePosted 2026-10-15
-- [ ] https://gamejobs.co/Social-Media-Manager-at-AlterStaff | AlterStaff | Social Media Manager | Remote | note: datePosted 2026-10-15
+- [x] ~~https://gamejobs.co/Senior-Community-Manager-at-Hyperhug | HyperHug | Senior Community Manager / Coordinator | Remote (also listed in Cyprus) | note: datePosted 2026-11-11~~ — swept: stale (8d old, first seen 2026-11-28)
+- [x] ~~https://gamejobs.co/Community-Manager-at-Gatoinary-Games | Gatoinary Games | Community Manager | Remote | note: datePosted 2026-10-15~~ — swept: stale (8d old, first seen 2026-11-28)
+- [x] ~~https://gamejobs.co/Social-Media-Manager-at-AlterStaff | AlterStaff | Social Media Manager | Remote | note: datePosted 2026-10-15~~ — swept: stale (8d old, first seen 2026-11-28)
+
+- [x] ~~https://www.linkedin.com/jobs/view/4494201662/ | Procter & Gamble | Community Manager Beauty Brands France | Paris, France | note: query: tu búsqueda abierta / ats api: active~~ — swept: stale (8d old, first seen 2026-11-28)
+- [x] ~~https://www.linkedin.com/jobs/view/4495306864/ | NETtoWORK | Social Media Manager | Italy (Remote) | note: query: tu búsqueda abierta / linkedin id 4495306864 >= 4300000000~~ — closed: posting gone (LinkedIn shows "No longer accepting applications" and no apply control)
+- [x] ~~https://www.linkedin.com/jobs/view/4495861027/ | LIMAGRAIN | CDI - Social Media Manager (H/F) | Paris, France | note: query: tu búsqueda abierta / ats api: active~~ — swept: stale (8d old, first seen 2026-11-28)
+- [x] ~~https://www.linkedin.com/jobs/view/4494248412/ | Jacquet Brossard - Groupe Limagrain | CDI - Social Media Manager (H/F) | Paris, France (Hybrid) | note: query: tu búsqueda abierta / linkedin id 4494248412 >= 4300000000~~ — closed: posting gone (LinkedIn shows "No longer accepting applications" and no apply control)
+- [x] ~~https://www.linkedin.com/jobs/view/4477722621/ | H Company | Content Manager | Paris, France (Hybrid) | note: query: social/content · EU remote · también en: Paris, France (Hybrid) / ats api: active~~ — swept: stale (8d old, first seen 2026-11-28)
+- [x] ~~https://www.linkedin.com/jobs/view/4495845377/ | Skello | Content Manager | Paris, France | note: query: community/social · France / linkedin id 4495845377 >= 4300000000~~ — swept: stale (8d old, first seen 2026-11-28)
+
+- [x] ~~https://careersincreative.com/jobs/51775-topdeck-productions-experienced-community-manager | Topdeck Productions | Experienced Community Manager | Fully remote (London-based; deadline may be 2026-11-28) | note: datePosted 2026-11-16~~ — swept: stale (8d old, first seen 2026-11-28)
+
+- [x] ~~https://www.linkedin.com/jobs/view/4495389368/ | La Petite Epicerie | Social media manager H/F | Montreuil, Île-de-France, France | note: linkedin id 4495389368 >= 4300000000~~ — closed: posting gone (LinkedIn shows "No longer accepting applications" and no apply control)
+
+- [x] ~~https://freehire.me/jobs/community-manager-brickworks-games-2pqhd5db | Brickworks Games | Community Manager | Limassol, Cyprus (remote terms not stated) | note: datePosted 2026-11-07~~ — swept: stale (8d old, first seen 2026-11-28)
+
+- [ ] https://weworkremotely.com/remote-jobs/pinterest-sr-communications-lead-product-consumer-communications | Pinterest | Sr. Communications Lead, Product & Consumer Communications | Anywhere in the World | posted: 2026-11-29
+
+- [ ] https://freehire.me/jobs/community-lead-talent-acquisition-advisor-emea-ashby-qluyjofk | Ashby | Community Lead & Talent Acquisition Advisor - EMEA | Remote (UK / EMEA) | note: datePosted 2026-11-23
+
+- [ ] https://www.linkedin.com/jobs/view/4488757026/ | Collective.work | Content Manager - Freelance - Freelance | France | note: ats api: active
+- [ ] https://www.linkedin.com/jobs/view/4488747454/ | Collective.work | Content Manager - Permanent | France | note: ats api: active
+
+- [ ] https://www.linkedin.com/jobs/view/4489973571/ | HyperHug | Senior Community Manager | Cyprus / remote worldwide | note: ats api: active
+
+- [ ] https://www.linkedin.com/jobs/view/4488734968/ | Collective.work | Content Manager - Permanent | France | note: ats api: active
+
+- [ ] https://spotware.applytojob.com/apply/ahogwjiv7t/community-manager | Spotware | Community Manager | Remote - Cyprus | note: datePosted 2026-11-25
+- [ ] https://clearly.breezy.hr/p/6d30a8e870d9-influencer-community-manager | Clearly (LY Lawyers) | Influencer & Community Manager | Remote - Spain | note: datePosted 2026-11-20
+- [ ] https://apply.workable.com/panic-stations/j/141E7838A8 | Panic Stations | Social and Community Manager | Remote - UK | note: ats api: active
+- [ ] https://freehire.me/jobs/social-media-community-manager-remote-aerialbuz-aerialbuz-infosystems-ltd-hwyqizcn | AerialBuz InfoSystems | Social Media & Community Manager | Remote - UK | note: datePosted 2026-10-20
+
+- [ ] https://freehire.me/jobs/social-media-manager-english-french-speaker-greenpark-ryi6llr5 | Greenpark | Social Media Manager (English & French Speaker), 12-month FTC | Full remote (Europe / EMEA / France) | note: datePosted 2026-11-18
+
+- [ ] https://www.welcometothejungle.com/en/companies/natural-cycles/jobs/uk-communications-manager_london_4wvj4dnm | Natural Cycles | UK Communications Manager | London, United Kingdom, Remote | posted: 2026-11-30
+
+- [ ] https://haystackapp.io/jobs/819d7c97-208d-498d-900b-f11a2692deb3 | Panic Stations | Professional Sh1tposter (Social and Community Manager) | Remote (UK only), 3-month contract | note: datePosted 2026-11-16
+
+- [ ] https://workingames.com/jobs/community-manager-brickworks-games-5489915 | Brickworks Games | Community Manager | Remote - Limassol, Cyprus | note: datePosted 2026-11-27
+
+- [ ] https://workingames.com/jobs/community-manager-alkimia-interactive-5511459 | Alkimia Interactive | Community Manager | Remote / Barcelona, Spain | note: datePosted 2026-11-29
+
+- [ ] https://www.linkedin.com/jobs/view/4492220127/ | Hostinger | Community Manager | Remote (Lisbon/Barcelona) | note: linkedin id 4492220127 >= 4300000000
+
+- [ ] https://www.welcometothejungle.com/en/companies/ebra/jobs/social-media-content-manager_paris | Groupe EBRA | Social Media & Content Manager | Lyon, France | posted: 2026-11-30
+
+- [x] ~~https://www.linkedin.com/jobs/view/4495937054/ | Groupe EBRA | Social Media & Content Manager | Paris, Île-de-France, France | note: ats api: active~~ — closed: posting gone (LinkedIn shows "No longer accepting applications" and no apply control)
+
+- [ ] https://www.linkedin.com/jobs/view/4496342521/ | Web International Services Ltd. (WIS) | Community Manager (DACH Market) | Sliema (Remote) | note: query: tu búsqueda abierta / linkedin id 4496342521 >= 4300000000
+
+- [ ] https://italentplus.teamtailor.com/jobs/8816082-social-media-community-manager | iTalent PLUS (iGaming client) | Social Media & Community Manager | Remote, Europe | note: datePosted 2026-11-30
+
+- [ ] https://weworkremotely.com/remote-jobs/coinbase-internal-communications-manager | Coinbase | Internal Communications Manager | Anywhere in the World | posted: 2026-11-30
+
+- [ ] https://www.linkedin.com/jobs/view/4496354812/ | Nam Studio | Social media manager | Avigliana (Remote) | note: query: tu búsqueda abierta / ats api: active
+- [ ] https://www.linkedin.com/jobs/view/4494558202/ | Arcadia | Human Resources Communications Manager | Denmark (Remote) | note: query: social/content · EU remote / linkedin id 4494558202 >= 4300000000
+
+- [ ] https://apply.workable.com/devoted-studios-1/j/2A6D734694/ | Devoted Studios | Social Media Manager | Remote - Worldwide | note: ats api: active
+
+- [ ] https://apply.workable.com/j/89CFB73415 | Pavago | Social Media Manager | Pakistan · Remote | posted: 2026-11-30
+- [ ] https://jobs.lever.co/mcgovern/30fa1a85-861b-4c91-9d81-1df82c1e1b51 | mcgovern | Digital Communications Associate | Remote | posted: 2026-11-30
+
+- [ ] https://startup.jobs/social-content-manager-referrals-only-company-10911917 | Referrals Only | Social Content Manager | Remote, United Kingdom | posted: 2026-11-26
+
+- [ ] https://www.welcometothejungle.com/en/companies/ebra/jobs/social-media-content-manager-h-f-ebra-sports | Groupe EBRA | Social Media & Content Manager H/F EBRA Sports | Lyon, France | posted: 2026-12-01
+
+- [ ] https://www.linkedin.com/jobs/view/4496543692/ | Huntress | Community Lead | Dublin, Ireland (Remote) | note: query: tu búsqueda abierta / linkedin id 4496543692 >= 4300000000
+- [ ] https://www.linkedin.com/jobs/view/4496238268/ | European Institute of Professional Intelligence Officers | Director of Membership & Community Development | Rotterdam and The Hague (Remote) | note: query: tu búsqueda abierta / linkedin id 4496238268 >= 4300000000
+- [ ] https://www.linkedin.com/jobs/view/4487973069/ | Revolut | Global Head of Social | Cyprus (Remote) | note: query: tu búsqueda abierta · también en: Spain (Remote) · Portugal (Remote) · Porto (Remote) · Poland (Remote) / linkedin id 4487973069 >= 4300000000
+
+- [x] ~~https://freehire.me/jobs/senior-community-manager-entity-qrkkq4ma | Entity | Senior Community Manager | Remote (UK or Ireland residents only) | note: datePosted 2026-11-12~~ — swept: negative-title (Remote (UK or Ireland residents only))
+
+- [x] ~~https://www.linkedin.com/jobs/view/4494868845/ | Agile Lab | Strategic B2B Marketing & Communications Manager (Remote) | Milan, Lombardy, Italy | note: linkedin id 4494868845 >= 4300000000~~ — swept: location (Milan, Lombardy, Italy)
+
+- [ ] https://job-boards.greenhouse.io/huntress/jobs/8195999003 | Huntress | Community Lead | Remote UK | note: ats api: active
+
+- [ ] https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote | Meowtel | Community Specialist (Support & Social Media) - Remote | Anywhere in the World | posted: 2026-12-01
+
+- [ ] https://www.linkedin.com/jobs/view/4497070247/ | OLÉRIQUE / Prevention-First Skincare | Community Manager | Paris, Île-de-France, France | note: linkedin id 4497070247 >= 4300000000
+
+- [ ] https://apply.workable.com/j/032C474325 | Pavago | Social Media Manager | Pakistan · Remote | posted: 2026-12-01
+- [ ] https://recruiting.paylocity.com/Recruiting/Jobs/Details/4701747 | Nimble Solutions | Product Marketing & Content Manager | Chesterfield Office Hybrid or Remote, Remote | posted: 2026-12-01
+- [x] ~~https://jobs.ashbyhq.com/hcompany/d5d1f570-1d88-4cd8-a08b-44e5945774cd | hcompany | Executive Events and Communications Manager | Hybrid Paris · Paris · France · Hybrid London · United Kingdom | posted: 2026-11-30~~ — closed: posting gone (Ashby posting not listed on the board — removed/unlisted)
+- [ ] https://fr.linkedin.com/jobs/view/responsable-communication-marques-et-proximit%C3%A9-f-h-at-groupe-emera-4496647240 | Groupe Emera | Responsable Communication Marques et Proximité F/H
+
+- [ ] https://weworkremotely.com/remote-jobs/anthropic-community-engagement-manager-data-centers-ohio | Anthropic | Community Engagement Manager, Data Centers (Ohio) | Anywhere in the World | posted: 2026-12-02
+
+- [x] ~~https://www.linkedin.com/jobs/view/4479803279/ | Publitas.com | Social Media Manager ( SaaS / Remote / Part-time / Belgium ) | Belgium | note: linkedin id 4479803279 >= 4300000000~~ — swept: location (Belgium)
+
+- [ ] https://www.linkedin.com/jobs/view/4493877698/ | IM Capital Holding - Cambodia | Social Media Manager | Poland (Remote) | note: query: tu búsqueda abierta / linkedin id 4493877698 >= 4300000000
+- [ ] https://www.linkedin.com/jobs/view/4495541792/ | Foodhub | Social Media Manager | Dublin, Ireland (Remote) | note: query: tu búsqueda abierta / ats api: active
+
+- [ ] https://www.agilityrobotics.com/about/job-post?gh_jid=6278443004 | agilityrobotics | Senior Corporate Communications Manager | Remote · Remote | posted: 2026-12-02
+
+- [ ] https://himalayas.app/companies/nvision-quantum-technologies-gmbh/jobs/communications-manager-quantum-science-m-f-d?utm_source=api | NVision Quantum Technologies GmbH | Communications Manager - Quantum Science (m/f/d) | Remote (worldwide) | posted: 2026-12-03
+
+- [ ] https://www.linkedin.com/jobs/view/4493894040/ | BettingJobs | International Social Media Manager | Portugal (Remote) | note: query: tu búsqueda abierta / ats api: active
+- [ ] https://www.linkedin.com/jobs/view/4495463665/ | SYNTX.AI | Social Media Manager at SYNTX.AI | Latvia (Remote) | note: query: social/content · EU remote / ats api: active
+
+- [ ] https://job-boards.greenhouse.io/okx/jobs/8223069003 | OKX | Global Social Media Lead | London, England, United Kingdom; Remote Roles - EMEA | posted: 2026-12-03
+
+- [ ] https://www.linkedin.com/jobs/view/4491728370/ | SDP Games | Community & Social Media Manager – Steam - Friendslop | France | note: ats api: active
+
+- [ ] https://www.linkedin.com/jobs/view/4497145424/ | The Social Shepherd | Freelance Social Media Manager | Düsseldorf, Germany (Remote) | note: query: tu búsqueda abierta / ats api: active
+- [ ] https://www.linkedin.com/jobs/view/4497127648/ | Nantes Métropole | Collaborateur de Cabinet - Community manager H/F | Nantes, France | note: query: community · EU remote / ats api: active
+
+- [ ] https://www.linkedin.com/jobs/view/4498221168/ | Servier France | Global Brand Content Manager - H/F | Suresnes, Île-de-France, France | note: ats api: active
+
+- [ ] https://www.linkedin.com/jobs/view/4498171701/ | Monest Capital | Social Media Manager | Spain (Remote) | note: query: tu búsqueda abierta / ats api: active
+
+- [ ] https://startup.jobs/creator-and-community-manager-grove-collaborative-10947748 | Grove Collaborative | Creator and Community Manager | Remote | posted: 2026-12-02
+- [ ] https://startup.jobs/organic-content-manager-grove-collaborative-10947749 | Grove Collaborative | Organic Content Manager | Remote | posted: 2026-12-02
+- [ ] https://himalayas.app/companies/nvision/jobs/communications-manager-quantum-science-m-f-d?utm_source=api | NVision | Communications Manager - Quantum Science (m/f/d) | Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands | posted: 2026-12-03
+
+- [ ] https://www.welcometothejungle.com/en/companies/enky/jobs/content-manager_levallois-perret | Enky | Content Manager | Levallois-Perret, France, Remote | 55000-60000 EUR | posted: 2026-12-03
+
+- [x] ~~https://himalayas.app/companies/xayn/jobs/social-media-manager-m-f-d-legal-ai-tech-scale-up-full-remote?utm_source=api | Xayn | Social Media Manager (m/f/d) / Legal AI Tech Scale-Up /Full Remote | Germany | posted: 2026-12-03~~ — swept: location (Germany)
+
+- [ ] https://himalayas.app/companies/states-united-democracy/jobs/social-media-manager?utm_source=api | States United Democracy | Social Media Manager | Remote (worldwide) | posted: 2026-12-03
+
+- [x] ~~https://job-boards.greenhouse.io/loenbro/jobs/4532570009 | loenbro | Communications Manager | Remote · Remote | posted: 2026-12-03~~ — closed: posting gone (ATS API 404 — posting removed)
+- [ ] https://apply.workable.com/j/30F3652B9E | Feeld | Media Relations and Communications Lead (Fixed Term Contract) | London, United Kingdom · Remote | posted: 2026-12-03
+- [x] ~~https://fr.linkedin.com/jobs/view/senior-developer-community-manager-at-mistral-4498270136 | Mistral | Senior Developer Community Manager~~ — swept: negative-title (Paris, Île-de-France, France, France)
+
+- [ ] https://www.linkedin.com/jobs/view/4497360117/ | Enky / Furniture Solutions | Content Manager | Levallois-Perret (Remote) | note: query: social/content · EU remote / linkedin id 4497360117 >= 4300000000
+- [ ] https://www.linkedin.com/jobs/view/4497392055/ | Whatnot | Interim Senior Communications Manager, Germany (Fixed-Term) | Berlin (Remote) | note: query: social/content · EU remote / ats api: active
+
+- [ ] https://jobicy.com/jobs/167407-senior-social-media-manager-global-social-media-lead | OKX | Senior Social Media Manager/Global Social Media Lead | EMEA | posted: 2026-12-04
+
+- [ ] https://www.linkedin.com/jobs/view/4496103754/ | Volue | Communications Manager | Spain (Remote) | note: query: social/content · EU remote · también en: Poland (Remote) / linkedin id 4496103754 >= 4300000000
+- [ ] https://www.linkedin.com/jobs/view/4472853138/ | Clio | Staff Content Manager | Italy (Remote) | note: query: social/content · EU remote / ats api: active
+- [ ] https://www.linkedin.com/jobs/view/4490380198/ | EUROAPI | Digital & Content Manager | Paris, France (Hybrid) | note: query: community/social · France / linkedin id 4490380198 >= 4300000000
+
+- [ ] https://www.linkedin.com/jobs/view/4498567234/ | Progress Partners | Senior Social Media Manager | European Union | note: ats api: active
+
+- [ ] https://startup.jobs/knowledge-content-manager-tekmetric-10950167 | Tekmetric | Knowledge Content Manager | Remote | posted: 2026-12-03
+
+- [ ] https://startup.jobs/community-manager-fixed-term-contract-pennylane-sas-10961207 | Pennylane SAS | Community Manager (Fixed-Term Contract) | Remote, France | posted: 2026-12-04
+
+- [ ] https://jobs.ashbyhq.com/pennylane/4a409fdc-61a4-4d72-bd50-8701238ce4b5 | pennylane | Community Manager (Fixed-Term Contract) | France · France, Metropolitan · Remote | posted: 2026-12-04
+
+- [ ] https://www.linkedin.com/jobs/view/4496117288/ | SkoluLīga | Country content manager | Estonia (Remote) | note: query: community · EU remote / ats api: active
+- [x] ~~https://www.linkedin.com/jobs/view/4497729548/ | YOFC | Content Social Media Manager Specialist | Ireland (Remote) | note: query: community/social · France / ats api: active~~ — closed: posting gone (LinkedIn shows "No longer accepting applications" and no apply control)
+
+- [ ] https://www.linkedin.com/jobs/view/4490793262/ | Lucanet | Senior Community & Communications Manager | Amsterdam, Netherlands (Remote) | note: query: community · EU remote / linkedin id 4490793262 >= 4300000000
+
+- [ ] https://startup.jobs/senior-social-media-manager-db-financial-10961534 | DB Financial | Senior Social Media Manager | Remote, Egypt | posted: 2026-12-04
+
+- [ ] https://www.linkedin.com/jobs/view/4498915772/ | Blacksmith Agency | Paid Social Media Manager (Remote, Santa Cruz de la Sierra) | Bo (Remote) | note: query: social/content · EU remote / ats api: active
