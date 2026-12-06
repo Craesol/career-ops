@@ -409,6 +409,25 @@ search_queries:
       ("Community Lead" OR "Director of Community" OR "Head of Community") (remote OR Europe OR
       EMEA) -intern -junior
     enabled: true
+  # ---- Marketplaces de freelance / redes con vetting (anadido 2026-12-06) --
+  # Pedidos expresamente por el usuario. Ninguno de estos siete tiene feed
+  # publico legible (ver el bloque de job_boards al final del fichero), asi
+  # que entran por L3, que llega por el indice del buscador. Van AGRUPADOS a
+  # proposito: dos queries en vez de siete, porque cada query enabled es una
+  # llamada de L3 CADA HORA en las dos maquinas-motor.
+  # OJO: el nightly de las 07:31 solo corre las 14 primeras queries enabled
+  # (L3_MAX_QUERIES, daily-consolidated.mjs), asi que estas dos solo corren en
+  # el escaneo horario, que no tiene tope. Subir el tope es decision aparte.
+  - name: Marketplaces freelance — Community/Social
+    query: >-
+      ("community manager" OR "head of community" OR "social media manager" OR "content manager")
+      (site:upwork.com OR site:contra.com OR site:toptal.com)
+    enabled: true
+  - name: Redes con vetting — Community/Content
+    query: >-
+      ("community manager" OR "content manager" OR "social media manager") (site:turing.com OR
+      site:arc.dev OR site:flexiple.com OR site:lemon.io)
+    enabled: true
 tracked_companies:
   - name: Perk
     careers_url: https://jobs.ashbyhq.com/perk
@@ -2056,8 +2075,12 @@ job_boards:
   - name: 4 Day Week
     careers_url: https://4dayweek.io/api/jobs
     provider: 4dayweek
-    enabled: false
-    notes: Niche — enable if of interest
+    enabled: true
+    notes: >-
+      4-day-week / reduced-hours roles. Enabled 2026-12-06 (it came from the
+      "40 remote job sites" list the user passed): zero-token JSON feed, drops
+      expired postings itself, and the board is small enough that paging it is
+      one request per page up to max_pages (3).
   - name: BuiltIn
     careers_url: https://builtin.com/jobs/remote
     scan_method: local_parser
@@ -2332,3 +2355,125 @@ job_boards:
       role: social-media-strategist
     enabled: true
 
+  # ---- Lista "40 remote job sites" (anadido 2026-12-06) -------------------
+  # El usuario paso una lista de 40 boards remotos para ampliar las fuentes.
+  # Diez ya estaban configurados (WeWorkRemotely, RemoteOK, Remotive, Working
+  # Nomads, Himalayas, Welcome to the Jungle, Jobspresso, NoDesk, BuiltIn,
+  # CryptocurrencyJobs) y 4 Day Week estaba configurado pero apagado: se
+  # enciende arriba. Estas tres son las que el repo puede leer HOY, con
+  # provider existente y robots.txt a favor; cada una verificada en vivo con
+  # probe-sources.mjs el 2026-12-06.
+  - name: Landing.jobs
+    careers_url: https://landing.jobs/api/v1/jobs
+    provider: landingjobs
+    enabled: true
+    notes: >-
+      Tech board con base europea, feed JSON board-wide en una sola llamada
+      (sin paginar). El feed v1 no trae nombre de empresa: el provider lo
+      deriva del slug de la URL del anuncio, asi que la columna Company puede
+      salir humanizada a medias y conviene confirmarla en el anuncio.
+  - name: Authentic Jobs
+    careers_url: https://authenticjobs.com/job-feed.xml
+    scan_method: local_parser
+    parser:
+      command: node
+      script: scripts/parsers/authenticjobs-jobs.mjs
+      format: jobs-json-v1
+    enabled: true
+    notes: >-
+      Board hand-reviewed (hoy mas tech/AI que diseno: Figma, Cloudflare,
+      Supabase, Pinecone, Substack). NO vale provider wp-job-manager: el sitio
+      redirige 301 de /?feed=job_feed a /job-feed.xml y ese provider pide
+      redirect:error, asi que fallaba con "fetch failed". El parser local lee
+      el feed canonico. 29 anuncios con pubDate real; el feed no trae empresa
+      ni localidad como campos, van dentro del titulo ("{puesto} at {empresa}")
+      y el parser los separa.
+  - name: Solana Jobs (ecosystem)
+    careers_url: https://jobs.solana.com/jobs
+    provider: getro
+    enabled: true
+    notes: >-
+      Board del ecosistema Solana, servido por Getro (confirmado en la pagina:
+      network.id en __NEXT_DATA__ + referencias a getro.com), asi que lo lee el
+      provider getro ya existente. Cripto es el dominio del candidato y este
+      board agrega decenas de empresas que no tienen board propio en
+      portals.yml. robots.txt: Allow / con Crawl-delay 1.
+
+  # ---- Marketplace de freelance, a peticion expresa (2026-12-06) ----------
+  # De los ocho marketplaces de la lista (Upwork, Freelancer, Contra, Toptal,
+  # Turing, Arc.dev, Flexiple, Lemon.io), Freelancer es el UNICO con API
+  # publica sin auth y sin robots.txt en contra. Los otros siete entran por
+  # search_queries (ver la seccion de arriba). Aviso importante: son
+  # PROYECTOS, no puestos, y la API devuelve owner_id null siempre, o sea
+  # SIN EMPLEADOR: por la regla de agregadores y el Bloque G, estas filas
+  # deberian pararse en la verificacion y no convertirse en candidaturas. El
+  # presupuesto NO se mapea a salario (es precio de proyecto, no retribucion
+  # anual); va en la descripcion, etiquetado.
+  - name: Freelancer (proyectos)
+    careers_url: https://www.freelancer.com/api/projects/0.1/projects/active/
+    scan_method: local_parser
+    parser:
+      command: node
+      script: scripts/parsers/freelancer-projects.mjs
+      format: jobs-json-v1
+    enabled: true
+    notes: >-
+      API publica zero-auth, una llamada por frase de busqueda (las mismas
+      cinco que builtin-jobs.mjs) con limit 30: ~118 proyectos por pase, todos
+      con fecha real (time_submitted). Sin empresa a proposito: local-parser
+      rellena la columna con el nombre de esta entrada. robots.txt del grupo *
+      no prohibe /api/ (si prohibe /ajax/ y /projects/browse.php, que no se
+      tocan). Si el pipeline se llena de ruido, el remedio es el title_filter
+      o bajar LIMIT en el parser, no desactivar medio portals.yml.
+
+  # ---- Del resto de la lista de 40, por que NO estan aqui -----------------
+  # Verificado en vivo el 2026-12-06. No volver a intentarlo sin un motivo
+  # nuevo; si alguna abre una API publica, aqui queda el porque de hoy.
+  #
+  # Proteccion anti-bot (politica del repo: no se sortea, ver echojobs #2976):
+  #   CryptoJobsList (cryptojobslist.com) y crypto.jobs — son EL MISMO board en
+  #     dos dominios (mismo feed, byte a byte). El RSS /jobs.rss existe y
+  #     responde 200 a curl, pero desde node/undici devuelve 403 con
+  #     cf-mitigated: challenge ("Just a moment..."). Sigue cubierto por la
+  #     search_query "CryptoJobsList — Community" (L3), que llega por el indice
+  #     del buscador y no por el feed.
+  #   web3.career — timeout desde aqui; ya cubierto por su search_query y por
+  #     prune-stale-web3career.mjs.
+  #
+  # Sin superficie publica legible (SPA sin API ni feed: ?feed=job_feed y
+  # /feed devuelven el HTML de la aplicacion):
+  #   JustRemote, Dynamite Jobs, SkipTheDrive (WordPress, pero sin feed de
+  #   empleos), Jobgether, PowerToFly, Remote3, Wellfound, Cutshort,
+  #   Hubstaff Talent.
+  #
+  # Board renderizado en el navegador, sin payload en el HTML:
+  #   a16z Jobs (jobs.a16z.com) — Next.js sin __NEXT_DATA__; no es Getro ni
+  #   Consider. El SSR solo trae ~40 enlaces directos a Greenhouse/Ashby de las
+  #   participadas. La via buena es anadir esas participadas como
+  #   tracked_companies, no el board. (Existe provider a16z-speedrun-talent,
+  #   pero es otra red: speedrun-talent-network.com.)
+  #   Bankless Jobs — redirige a share.hirechain.io, board de terceros.
+  #
+  # Marketplaces de freelance / redes con vetting: trabajo por proyecto, no
+  # puestos al uso. El usuario los pidio igualmente el 2026-12-06, asi que
+  # entran, pero por la via que cada uno permite:
+  #   Freelancer — job_board arriba (API publica zero-auth).
+  #   Upwork — su RSS vive bajo /ab/, que robots.txt prohibe, igual que
+  #     /*/jobs/search*. Entra por search_query, no por feed.
+  #   Toptal — /api/ prohibido en robots.txt y no publica lista de puestos.
+  #   Turing — /api/* prohibido; las paginas de puestos si se indexan.
+  #   Arc.dev — permite /, pero su listado es dev puro y sin API: search_query.
+  #   Flexiple — /jobs redirige a /talent: no hay board que leer.
+  #   Lemon.io — /jobs devuelve 404: no hay board que leer.
+  #   Contra — /opportunities responde pero sirve una pagina vacia de 14 KB.
+  #   Los siete comparten las dos queries agrupadas de search_queries.
+  #
+  # Otros:
+  #   FlexJobs — suscripcion de pago, sin feed publico.
+  #   LinkedIn — ya tiene su propia via en este fork (linkedin-session-scan.mjs,
+  #     linkedin-alerts-parser.mjs y la search_query "LinkedIn — Community");
+  #     no entra como job_board.
+  #   Torre — provider RETIRADO upstream (#4859): su API publica responde 400.
+  #   Dribbble Jobs — su RSS (dribbble.com/jobs.rss) SI funciona, pero es un
+  #     board de diseno puro: el title_filter lo dejaria casi en cero. Se deja
+  #     fuera a proposito; queda anotado por si cambian los arquetipos.
